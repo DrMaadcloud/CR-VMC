@@ -1,0 +1,5 @@
+method,knob,seeds,window_overload_rate,energy_kwh,active_hosts
+gauss,0.01,10,0.000268721,2312.82,35.6637
+hl_adaptive,0.01,10,0.000775605,2266.43,34.0084
+hl_static,0.01,10,0.000630581,2269.56,34.1472
+vm_conf,0.01,10,0,4150.56,83.2517

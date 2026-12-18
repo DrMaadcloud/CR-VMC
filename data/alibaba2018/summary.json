@@ -1,0 +1,24 @@
+{
+  "containers": 4731,
+  "app_du": 1468,
+  "max_per_app_du": 40,
+  "steps": 2304,
+  "step_seconds": 300,
+  "candidates": 12013,
+  "candidates_with_coverage": 4737,
+  "missing_share": 0.041889,
+  "first_step": 288,
+  "days": 8,
+  "cores_distribution": {
+    "2.0": 1,
+    "4.0": 3783,
+    "6.0": 8,
+    "8.0": 881,
+    "16.0": 50,
+    "24.0": 3,
+    "32.0": 5
+  },
+  "request_equals_limit_share": 0.8556,
+  "seed": 20261022,
+  "finished": "2026-10-24 18:59:53"
+}

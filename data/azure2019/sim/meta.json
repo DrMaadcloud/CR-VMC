@@ -1,0 +1,14 @@
+{
+  "vms": 5972,
+  "steps": 4608,
+  "first_step_of_trace": 4032,
+  "step_seconds": 300,
+  "window_readings": 12,
+  "calibration_steps": 2016,
+  "test_steps": 2592,
+  "scale": 0.01,
+  "missing_code": 65535,
+  "layout": "uint16 little-endian, VM-major: value[vm * steps + step]",
+  "demand": "5-minute max CPU % of the VM's cores",
+  "forecasts": "median and 90% quantile of the peak over steps t..t+11"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "CR-VMC: code, data and results for conformal risk-controlled virtual machine consolidation",
+  "upload_type": "software",
+  "description": "Code, data and simulation results for the article 'Conformal risk-controlled virtual machine consolidation: letting the operator set the overload risk' (M. M. Khalil). The repository contains the trace extraction and forecasting pipeline, the Java simulator with all baselines, the CloudSim Plus replay, the statistical analysis and figure scripts, the Azure 2019 VM sample with its simulator input, the identifiers of the Alibaba 2018 container sample, and every simulation run reported in the paper.",
+  "creators": [
+    {
+      "name": "Khalil, Maad Modher",
+      "affiliation": "Department of Computer Science, University of Diyala, Iraq",
+      "orcid": "0000-0002-9674-739X"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": ["cloud computing", "virtual machine consolidation", "conformal prediction", "chance constraints", "energy efficiency", "risk control", "CloudSim Plus"],
+  "language": "eng"
+}

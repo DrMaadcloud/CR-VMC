@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "CR-VMC: code, data and results for conformal risk-controlled virtual machine consolidation"
+type: software
+authors:
+  - family-names: Khalil
+    given-names: Maad Modher
+    affiliation: "Department of Computer Science, University of Diyala, Iraq"
+    orcid: "https://orcid.org/0000-0002-9674-739X"
+    email: maadalomar@gmail.com
+license: GPL-3.0-only
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - cloud computing
+  - virtual machine consolidation
+  - conformal prediction
+  - chance constraints
+  - energy efficiency
+  - risk control
+preferred-citation:
+  type: article
+  title: "Conformal risk-controlled virtual machine consolidation: letting the operator set the overload risk"
+  authors:
+    - family-names: Khalil
+      given-names: Maad Modher
+      orcid: "https://orcid.org/0000-0002-9674-739X"
+  journal: "Journal of Network and Computer Applications"
+  year: 2026
+  notes: "Submitted"

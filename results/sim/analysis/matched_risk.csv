@@ -1,0 +1,45 @@
+alpha,competitor,label,seeds_in_range,seeds,ref_energy_kwh,competitor_energy_kwh,energy_saving_pct,host_saving_pct,p_wilcoxon,A12_competitor_gt_ref,p_holm
+0.005,vm_conf,"Per-VM conformal, summed",13,30,2150.72,2156.99,0.250597,0.850115,0.167725,0.52071,1
+0.005,gauss,Gaussian chance constraint,11,30,2128.92,2128.47,-0.0637115,0.274373,0.831055,0.512397,1
+0.005,hl_groups_sub,"Host-level, random co-tenant groups",23,30,2159.83,2163.95,0.175894,0.796506,0.0326698,0.512287,0.653396
+0.005,hl_static,"Host-level conformal, static",22,30,2167.79,2169.81,0.0921778,0.372457,0.799034,0.495868,1
+0.005,hl_groups_rand,"Host-level, random groups (no subscriptions)",15,30,2121.68,2123.66,0.101376,0.595542,0.151428,0.506667,1
+0.005,hl_rolling,"Host-level conformal, rolling",23,30,2187.53,2188.85,0.0761584,-0.0901711,0.822927,0.502836,1
+0.005,point,Point forecast + threshold,30,30,2135.91,2141.76,0.25103,-0.0476916,0.100397,0.51,1
+0.005,gamma,Gamma-robust,9,30,2153.04,2165.98,0.568645,1.65328,0.128906,0.54321,1
+0.005,thr,Static threshold (THR),30,30,2135.91,2231.1,4.10616,8.25163,0.000666553,0.601111,0.0166638
+0.005,lr,Local regression (Beloglazov-Buyya),19,30,2166.88,2164.04,-0.218684,-2.38993,0.418041,0.476454,1
+0.005,mad,MAD (Beloglazov-Buyya),0,30,,,,,,,
+0.01,vm_conf,"Per-VM conformal, summed",2,30,2208.12,2215.59,0.33504,0.924256,,0.5,
+0.01,gauss,Gaussian chance constraint,3,30,2220.99,2231.51,0.468822,1.86817,,0.777778,
+0.01,hl_groups_sub,"Host-level, random co-tenant groups",11,30,2038.57,2043.75,0.254619,1.45253,0.00683594,0.553719,0.150391
+0.01,hl_static,"Host-level conformal, static",30,30,2115.14,2116.28,0.0529065,0.310739,0.381798,0.503333,1
+0.01,hl_groups_rand,"Host-level, random groups (no subscriptions)",25,30,2132.65,2133.83,0.063889,0.388222,0.252104,0.5056,1
+0.01,hl_rolling,"Host-level conformal, rolling",29,30,2124.55,2124.87,0.0257826,-0.0504063,0.88151,0.500595,1
+0.01,point,Point forecast + threshold,30,30,2115.14,2115.75,0.0260315,-1.9183,0.887195,0.502222,1
+0.01,gamma,Gamma-robust,0,30,,,,,,,
+0.01,thr,Static threshold (THR),30,30,2115.14,2151.75,1.75376,3.4277,0.00374443,0.54,0.086122
+0.01,lr,Local regression (Beloglazov-Buyya),26,30,2155.31,2164.61,0.448636,-0.685545,0.353321,0.525148,1
+0.01,mad,MAD (Beloglazov-Buyya),0,30,,,,,,,
+0.02,vm_conf,"Per-VM conformal, summed",0,30,,,,,,,
+0.02,gauss,Gaussian chance constraint,0,30,,,,,,,
+0.02,hl_groups_sub,"Host-level, random co-tenant groups",0,30,,,,,,,
+0.02,hl_static,"Host-level conformal, static",28,30,2089.3,2089.91,0.0261119,-0.185575,0.305226,0.501276,1
+0.02,hl_groups_rand,"Host-level, random groups (no subscriptions)",18,30,2188.35,2187.23,-0.0550649,-0.0440537,0.28373,0.496914,1
+0.02,hl_rolling,"Host-level conformal, rolling",30,30,2108.81,2110.17,0.0662962,-0.0893416,0.0277414,0.507778,0.58257
+0.02,point,Point forecast + threshold,30,30,2108.81,2111.52,0.120539,-4.08765,0.502761,0.505556,1
+0.02,gamma,Gamma-robust,0,30,,,,,,,
+0.02,thr,Static threshold (THR),29,30,2119.15,2125.86,0.357357,-2.04716,0.20533,0.511296,1
+0.02,lr,Local regression (Beloglazov-Buyya),30,30,2108.81,2112.39,0.183939,-3.75457,0.967674,0.503333,1
+0.02,mad,MAD (Beloglazov-Buyya),0,30,,,,,,,
+0.05,vm_conf,"Per-VM conformal, summed",0,30,,,,,,,
+0.05,gauss,Gaussian chance constraint,0,30,,,,,,,
+0.05,hl_groups_sub,"Host-level, random co-tenant groups",0,30,,,,,,,
+0.05,hl_static,"Host-level conformal, static",0,30,,,,,,,
+0.05,hl_groups_rand,"Host-level, random groups (no subscriptions)",0,30,,,,,,,
+0.05,hl_rolling,"Host-level conformal, rolling",0,30,,,,,,,
+0.05,point,Point forecast + threshold,30,30,2117,2130.14,0.605666,-4.37528,0.000123337,0.516667,0.00320676
+0.05,gamma,Gamma-robust,0,30,,,,,,,
+0.05,thr,Static threshold (THR),24,30,2132.57,2152.18,0.798898,-6.76774,0.0366492,0.526042,0.696335
+0.05,lr,Local regression (Beloglazov-Buyya),30,30,2117,2151.59,1.52184,-8.41093,0.000666553,0.531111,0.0166638
+0.05,mad,MAD (Beloglazov-Buyya),2,30,2051.75,2114.34,2.95469,-9.35458,,1,

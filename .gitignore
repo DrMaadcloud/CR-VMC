@@ -1,0 +1,19 @@
+# decompressed simulator input (recreate with: python data/unpack_data.py)
+data/azure2019/sim/*.bin
+# raw traces and intermediate files written by the extraction and offline stages
+data/azure2019/parts/
+data/azure2019/*.npz
+data/alibaba2018/raw/
+data/alibaba2018/*.npz
+data/alibaba2018/candidates*
+data/alibaba2018/container_meta_all.csv.gz
+data/alibaba2018/sim/
+# regenerated figures and scratch output
+results/figures/
+results/smoke/
+results/*_rerun/
+results/sim_power2/analysis/_tuning/
+__pycache__/
+*.pyc
+simulator/target/
+simulator/classes/
